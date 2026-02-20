@@ -1,0 +1,175 @@
+* {
+     box-sizing: border-box;
+}
+
+body {
+     padding: 0;
+     margin: auto;
+}
+
+section {
+     text-align: center;
+     width: 85%;
+     max-width: 600px;
+     background-color: rgb(255, 255, 255);
+     margin: 50px auto 10px;
+     box-shadow: 5px 5px 5px 5px rgb(221, 222, 223);
+     padding: 8px 0 10px 0;
+     border-left: 7px solid rgb(38, 50, 155);
+}
+
+#sectionstatut {
+     margin: 150px auto 10px;
+}
+
+#sectioncode {
+     margin: 150px auto 10px;
+     width: 88%;
+     max-width: 600px;
+}
+
+#info {
+     width: 95%;
+     margin: 10px auto;
+     font-size: 19px;
+}
+
+#contact {
+     font-size: 19px;
+}
+
+em {
+     font-size: 20px;
+     font-weight: 600;
+}
+
+h1 {
+     width: 93%;
+     max-width: 500px;
+     margin: 5px auto;
+     margin-bottom: 80px;
+     box-shadow: 3px 3px 3px 3px rgb(221, 222, 223);
+     padding: 5px;
+     border-left: 3px solid rgb(38, 50, 155);
+     font-family: Arial, Helvetica, sans-serif;
+}
+
+#label_statut {
+     position: relative;
+     bottom: 21px;
+}
+
+label {
+     color: black;
+     font-size: 23px;
+     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+a {
+     text-decoration: none;
+     font-size: 21px;
+     color: rgb(38, 50, 155);
+}
+
+#statut {
+     width: 70%;
+     max-width: 600px;
+     text-align: center;
+     height: 27px;
+     border: 1px solid rgb(36, 35, 35);
+     margin-top: 5px;
+}
+
+#statut:focus {
+     border: 2px solid rgb(136, 82, 21);
+}
+
+button {
+     width: 29%;
+     height: 35px;
+     border-radius: none;
+     border: 2px solid rgb(255, 255, 255);
+     font-size: 16px;
+     background-color: rgb(38, 50, 155);
+     color: rgb(255, 255, 255);
+     padding: auto;
+}
+
+button:hover {
+     width: 31%;
+     height: 37px;
+     background-color: rgb(92, 107, 240);
+}
+
+.distinction p {
+     margin-bottom: 10px;
+     position: relative;
+     bottom: 30px;
+     padding-bottom: 2px;
+}
+
+input {
+     width: 70%;
+     max-width: 600px;
+     text-align: center;
+     height: 27px;
+     border: 1px solid rgb(36, 35, 35);
+     margin-top: 5px;
+}
+
+input:focus {
+     outline: none;
+     border: 2px solid rgb(38, 50, 155);
+     background-color: white;
+}
+
+
+li {
+     list-style: none;
+}
+
+.btn-link {
+     display: block;
+     width: 98%;
+     padding: 15px 20px;
+     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+     color: white;
+     text-decoration: none;
+     text-align: center;
+     border-radius: 8px;
+     font-size: 1rem;
+     transition: transform 0.2s;
+}
+
+.btn-link,
+li {
+     margin: 15px 0;
+}
+
+
+#erreur {
+     color: red;
+     background-color: rgba(240, 61, 61, 0.1);
+     font-size: 15px;
+     position: relative;
+     bottom: 25px;
+}
+
+#succes {
+     color: rgb(61, 233, 18);
+     background-color: rgba(11, 243, 69, 0.2);
+     font-size: 15px;
+     position: relative;
+     bottom: 25px;
+}
+
+#connexion {
+     position: relative;
+     top: 50px;
+}
+
+#connexion_div {
+     position: relative;
+     top: 15px;
+}

@@ -1,0 +1,121 @@
+  * {
+       margin: 0;
+       padding: 0;
+       box-sizing: border-box;
+  }
+
+  body {
+       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+       color: #333;
+       line-height: 1.6;
+  }
+
+  #navF_accueil {
+       max-width: 1200px;
+       margin: 0 auto;
+       padding: 40px 20px;
+  }
+
+  #navF_accueil>h2 {
+       text-align: center;
+       color: #fff;
+       font-size: 2.1px;
+       margin-bottom: 10px;
+       text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+       background-image: url(i2.jpg);
+       padding: 100px;
+       background-position: center;
+       background-repeat: no-repeat;
+       background-size: cover;
+  }
+
+  #navF_accueil>h3 {
+       text-align: center;
+       color: #333232;
+       font-size: 1.5em;
+       margin-bottom: 30px;
+       font-weight: 300;
+  }
+
+  #divF_accueil {
+       background: #fff;
+       border-radius: 15px;
+       padding: 40px;
+       box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  }
+
+  #divF_accueil h3 {
+       color: #667eea;
+       font-size: 1.8em;
+       margin-top: 30px;
+       margin-bottom: 15px;
+       border-left: 5px solid #764ba2;
+       padding-left: 15px;
+  }
+
+  /*
+  #divF_accueil h3:first-of-type {
+       margin-top: 0;
+  }
+*/
+  #divF_accueil p {
+       margin-bottom: 20px;
+       text-align: justify;
+       font-size: 1.05em;
+       color: #555;
+  }
+
+  #divF_accueil strong {
+       color: #764ba2;
+       font-weight: 600;
+  }
+
+  #divF_accueil ul {
+       margin: 20px 0;
+       padding-left: 0;
+       list-style: none;
+  }
+
+  #divF_accueil ul li {
+       background: linear-gradient(90deg, #f8f9ff 0%, #fff 100%);
+       margin-bottom: 15px;
+       padding: 20px;
+       border-radius: 10px;
+       border-left: 4px solid #667eea;
+       transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  #divF_accueil ul li:hover {
+       transform: translateX(10px);
+       box-shadow: 0 5px 15px rgba(102, 126, 234, 0.2);
+  }
+
+  #divF_accueil ul li strong {
+       display: block;
+       font-size: 1.2em;
+       margin-bottom: 8px;
+       color: #667eea;
+  }
+
+  .category-section {
+       background: #f8f9ff;
+       padding: 25px;
+       border-radius: 10px;
+       margin-bottom: 20px;
+  }
+
+  @media (max-width: 480px) {
+
+       #navF_accueil>h2 {
+            font-size: 1.8em;
+       }
+
+       #divF_accueil {
+            padding: 25px;
+       }
+
+       #divF_accueil h3 {
+            font-size: 1.4em;
+       }
+  }
